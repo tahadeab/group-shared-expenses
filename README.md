@@ -1,5 +1,7 @@
 # ExpenseSplit
 
+[![CodeQL](https://github.com/tahadeab/group-shared-expenses/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/group-shared-expenses/actions/workflows/codeql.yml)
+
 **ExpenseSplit** is a modern, full-stack web application for tracking shared expenses within groups of friends, roommates, or travel companions. It automatically calculates each member's balance, suggests the most efficient way to settle up, and keeps everything synchronized in real time.
 
 The app is built with [React](https://react.dev/) 19, [Convex](https://convex.dev/) (database + backend + authentication), [Tailwind CSS](https://tailwindcss.com/) with a [shadcn/ui](https://ui.shadcn.com/) component system, and [Lucide](https://lucide.dev/) icons.
